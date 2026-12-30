@@ -1,0 +1,89 @@
+.gd {
+  display: grid;
+  gap: 4px;
+}
+
+.gd-facts {
+  margin-bottom: 8px;
+}
+
+.gd-facts .box small {
+  color: var(--mut);
+  display: block;
+  font-size: .78rem;
+  text-transform: uppercase;
+  letter-spacing: .6px;
+  margin-bottom: 4px;
+}
+
+.gd-facts .box h3 {
+  font-size: 1.15rem;
+  margin-top: 2px;
+}
+
+.gd-facts .lv {
+  margin-top: 6px;
+}
+
+.slot {
+  aspect-ratio: 16/9;
+  border-radius: 18px;
+  border: 1px solid var(--bd);
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 8px;
+  font-size: 3.4rem;
+  position: relative;
+  background: linear-gradient(135deg, rgba(92, 184, 255, .22), rgba(155, 107, 255, .22));
+  color: var(--fg);
+}
+
+.slot span {
+  font-size: .84rem;
+  color: var(--mut);
+  display: block;
+  text-align: center;
+}
+
+.slot .ico {
+  font-size: 1em;
+}
+
+.mg {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 14px;
+}
+
+.mg .slot {
+  aspect-ratio: auto;
+  min-height: 130px;
+  font-size: 2.6rem;
+}
+
+.mg .vd {
+  grid-row: span 2;
+  font-size: 4.5rem;
+}
+
+.gd .tl > div:last-child {
+  padding-bottom: 4px;
+}
+
+.gd .cols .box:not(.ck):not(.gd-facts .box) {
+  font-size: .94rem;
+}
+
+@media (max-width: 640px) {
+  .mg {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+
+  .mg .vd {
+    grid-row: auto;
+    min-height: 160px;
+  }
+}

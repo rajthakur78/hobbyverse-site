@@ -1,0 +1,61 @@
+.search-field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--bd);
+  background: var(--card);
+  border-radius: 12px;
+  padding: 0 12px;
+  flex: 1;
+  min-width: min(260px, 100%);
+  max-width: 340px;
+  margin: 24px 0;
+}
+
+.search-field input {
+  border: 0;
+  background: transparent;
+  padding: 11px 4px;
+}
+
+.search-field input:focus {
+  border: 0;
+}
+
+.search-field [data-icon] {
+  color: var(--mut);
+  font-size: 1rem;
+}
+
+#hobbyGrid {
+  margin-top: 0;
+}
+
+.hc {
+  display: block;
+}
+
+.hc .ic {
+  font-size: 3rem;
+  transition: .4s;
+  color: var(--fg);
+}
+
+.hc:hover .ic {
+  transform: scale(1.2) rotate(-6deg);
+}
+
+.hc h3 {
+  font-size: 1.25rem;
+}
+
+.hc p {
+  margin-top: 4px;
+}
+
+.hc-meta {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}

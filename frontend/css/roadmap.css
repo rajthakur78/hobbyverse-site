@@ -1,0 +1,195 @@
+.rm {
+  display: block;
+}
+
+.rt {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.rt .pb {
+  flex: 1;
+  margin: 0;
+}
+
+.rt span {
+  color: var(--mut);
+  font-size: .85rem;
+  white-space: nowrap;
+}
+
+.zz {
+  position: relative;
+  display: grid;
+  gap: 26px;
+}
+
+.zz:before,
+.zz:after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--bd);
+  margin-left: -1px;
+}
+
+.zz:after {
+  bottom: auto;
+  height: var(--p, 0%);
+  background: linear-gradient(var(--a), var(--b));
+  transition: height .7s;
+}
+
+.mn {
+  display: grid;
+  grid-template-columns: 1fr 54px 1fr;
+  align-items: center;
+  animation: up .7s both;
+  animation-delay: calc(var(--i) * .12s);
+}
+
+.na .mn {
+  animation: none;
+}
+
+.mn .dot {
+  grid-column: 2;
+  grid-row: 1;
+  justify-self: center;
+  z-index: 1;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--card);
+  border: 2px solid var(--bd);
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  transition: .4s;
+  font-size: .9rem;
+}
+
+.mn .dot .ico {
+  font-size: 1.1rem;
+}
+
+.mn.cur .dot {
+  border-color: var(--fg);
+  box-shadow: 0 0 0 6px var(--gl);
+}
+
+.mn.dn .dot {
+  background: var(--cb);
+  color: var(--ct);
+  border-color: var(--cb);
+}
+
+.mn .mc {
+  grid-row: 1;
+  grid-column: 1;
+  text-align: right;
+  margin: 0;
+}
+
+.mn:nth-child(even) .mc {
+  grid-column: 3;
+  text-align: left;
+}
+
+.mc h4 {
+  font-size: 1.15rem;
+  margin: 4px 0;
+}
+
+.mc p {
+  color: var(--mut);
+  font-size: .9rem;
+}
+
+.mn.dn .mc {
+  opacity: .7;
+}
+
+.mc small {
+  color: var(--mut);
+  font-size: .78rem;
+}
+
+.mb {
+  margin-top: 12px;
+  border: 1px solid var(--bd);
+  background: transparent;
+  color: var(--fg);
+  padding: 7px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  font: inherit;
+  font-size: .84rem;
+  transition: .25s;
+}
+
+.mb:hover {
+  background: var(--cb);
+  color: var(--ct);
+  border-color: var(--cb);
+}
+
+.mn.dn .mb {
+  background: var(--cb);
+  color: var(--ct);
+  border-color: var(--cb);
+}
+
+.mb:disabled {
+  opacity: .6;
+  cursor: wait;
+}
+
+.sum-card {
+  display: block;
+}
+
+.sum-card h3 {
+  margin-top: 10px;
+}
+
+.sum-card .pb {
+  margin: 12px 0 8px;
+}
+
+.sum-card small {
+  color: var(--mut);
+  font-size: .82rem;
+}
+
+#roadmapView {
+  min-height: 260px;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 860px) {
+  .mn {
+    grid-template-columns: 44px 1fr;
+  }
+
+  .mn .dot {
+    grid-column: 1;
+    justify-self: start;
+  }
+
+  .mn .mc,
+  .mn:nth-child(even) .mc {
+    grid-column: 2;
+    text-align: left;
+  }
+
+  .zz:before,
+  .zz:after {
+    left: 21px;
+  }
+}

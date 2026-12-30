@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="HobbyVerse helps you find your next hobby, follow a step-by-step guide, track milestones and learn from real people.">
+  <title>HobbyVerse – Find your next hobby</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script src="js/theme-init.js"></script>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body data-page="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="bar"></div>
+  <nav aria-label="Main navigation">
+    <a class="logo" href="index.html" aria-label="HobbyVerse home">
+      <span class="logo-mark" data-icon="spark"></span>
+      <span class="logo-text g">HobbyVerse</span>
+    </a>
+    <ul id="nv">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="hobbies.html">Hobbies</a></li>
+      <li><a href="guides.html">Guides</a></li>
+      <li><a href="experiences.html">Experiences</a></li>
+      <li><a href="roadmap.html">Roadmap</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button type="button" id="sb" aria-label="Search hobbies and pages">
+        <span data-icon="search"></span>
+        <span class="sb-label">Search</span>
+        <kbd>Ctrl K</kbd>
+      </button>
+      <button type="button" id="tg" aria-label="Toggle color theme" title="Toggle light / dark theme">◐</button>
+    </div>
+  </nav>
+
+  <main id="main" class="pgin">
+    <section class="hero">
+      <canvas id="cv" aria-hidden="true"></canvas>
+      <div class="ht">
+        <div class="w" style="--d:0s">
+          <span class="pill"><span data-icon="spark"></span> 7 hobbies · guided roadmaps · real stories</span>
+        </div>
+        <h1>
+          <span class="w" style="--d:.08s">Find your</span><br>
+          <span class="w g" style="--d:.22s">next obsession.</span>
+        </h1>
+        <p class="w" style="--d:.36s">Pick a hobby, learn the basics with a clear guide, tick off milestones and hear from people who started exactly where you are.</p>
+        <div class="av w" id="heroAvatars" style="--d:.46s" aria-hidden="true"></div>
+        <button type="button" class="sbx w" id="sb2" style="--d:.56s">
+          <span data-icon="search"></span>
+          <span>Search hobbies, guides or pages…</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+      </div>
+    </section>
+
+    <section class="hero-mq" aria-hidden="true">
+      <div class="mq">
+        <div class="mt bt" id="bigMarquee"></div>
+      </div>
+    </section>
+
+    <section class="s" id="hobbies">
+      <h2 class="t rv">Every hobby, one clear path.</h2>
+      <p class="sub rv">All seven hobbies in one stack — scroll through and see what catches your eye.</p>
+      <div class="stk" id="stackCards">
+        <div class="box skel tall" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="s stats-section" aria-label="HobbyVerse statistics">
+      <div class="cols" id="homeStats"></div>
+    </section>
+
+    <section class="s" id="how">
+      <h2 class="t rv">How HobbyVerse works</h2>
+      <p class="sub rv">Four simple steps from “I’m curious” to “I actually did it”.</p>
+      <div class="fw" id="howItWorks"></div>
+    </section>
+
+    <section class="s" id="featured">
+      <h2 class="t rv">Featured hobbies</h2>
+      <p class="sub rv">Hover a card to peek inside. Tap on mobile to open the full guide.</p>
+      <div class="acc rv" id="featuredHobbies"></div>
+    </section>
+
+    <section class="s" id="stories">
+      <h2 class="t rv">Real stories, real people</h2>
+      <p class="sub rv">Recent experiences shared by the HobbyVerse community.</p>
+      <div id="homeQuotes"></div>
+      <div class="more-link rv">
+        <a class="btn o" href="experiences.html">Read all stories →</a>
+      </div>
+    </section>
+
+    <section class="s cta rv">
+      <h2 class="t">Ready to try something new?</h2>
+      <p class="sub">Browse the hobbies, pick one and start your first roadmap today.</p>
+      <a class="btn" href="hobbies.html">Browse hobbies</a>
+      <a class="btn o" href="roadmap.html">Start a roadmap</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="fg">
+      <div>
+        <a class="logo" href="index.html">
+          <span class="logo-mark" data-icon="spark"></span>
+          <span class="logo-text g">HobbyVerse</span>
+        </a>
+        <p class="fabout">Find your next hobby, follow a step-by-step guide, track milestones and learn from real people across India.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="hobbies.html">All hobbies</a></li>
+          <li><a href="guides.html">Guides &amp; tutorials</a></li>
+          <li><a href="experiences.html">Real experiences</a></li>
+          <li><a href="roadmap.html">Activity roadmap</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Community</h4>
+        <ul>
+          <li><a href="experiences.html#share">Share your story</a></li>
+          <li><a href="roadmap.html">Track progress</a></li>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Popular hobbies</h4>
+        <ul>
+          <li><a href="hobby.html?id=hiking">Hiking</a></li>
+          <li><a href="hobby.html?id=skydiving">Skydiving</a></li>
+          <li><a href="hobby.html?id=climbing">Climbing</a></li>
+          <li><a href="hobby.html?id=surfing">Surfing</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="cp">© <span data-year></span> HobbyVerse · Built with Spring Boot &amp; vanilla JavaScript · Made for curious beginners.</p>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

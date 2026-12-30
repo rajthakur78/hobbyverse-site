@@ -1,0 +1,29 @@
+.contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: 26px;
+  align-items: start;
+}
+
+.page-head + .contact-grid {
+  margin-top: 30px;
+}
+
+.contact-grid .form-box {
+  max-width: none;
+}
+
+.contact-info {
+  display: grid;
+  gap: 18px;
+}
+
+.contact-info .ic {
+  font-size: 1.8rem;
+}
+
+@media (max-width: 860px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}

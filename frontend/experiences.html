@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Read real HobbyVerse experiences and share your own story, rating and best tip for a hobby.">
+  <title>Real Experiences – HobbyVerse</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script src="js/theme-init.js"></script>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/experiences.css">
+</head>
+<body data-page="experiences">
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="bar"></div>
+  <nav aria-label="Main navigation">
+    <a class="logo" href="index.html" aria-label="HobbyVerse home">
+      <span class="logo-mark" data-icon="spark"></span>
+      <span class="logo-text g">HobbyVerse</span>
+    </a>
+    <ul id="nv">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="hobbies.html">Hobbies</a></li>
+      <li><a href="guides.html">Guides</a></li>
+      <li><a href="experiences.html">Experiences</a></li>
+      <li><a href="roadmap.html">Roadmap</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button type="button" id="sb" aria-label="Search hobbies and pages">
+        <span data-icon="search"></span>
+        <span class="sb-label">Search</span>
+        <kbd>Ctrl K</kbd>
+      </button>
+      <button type="button" id="tg" aria-label="Toggle color theme" title="Toggle light / dark theme">◐</button>
+    </div>
+  </nav>
+
+  <main id="main" class="pgin">
+    <section class="s pg">
+      <div class="page-head rv">
+        <div>
+          <span class="pill"><span data-icon="chat"></span> Community</span>
+          <h1 class="t">Real experiences</h1>
+          <p class="sub">Honest stories from people who tried these hobbies — what it felt like, what they would do differently and their best tip for you.</p>
+        </div>
+      </div>
+
+      <div class="chips" id="expChips" role="tablist" aria-label="Filter stories by hobby"></div>
+      <div class="cols" id="el" aria-live="polite"></div>
+    </section>
+
+    <section class="s" id="share">
+      <h2 class="t rv">Share your experience</h2>
+      <p class="sub rv">Tried one of these hobbies? Tell others how it went and the one tip you wish you knew before starting.</p>
+
+      <form id="experienceForm" class="box form-box rv" novalidate>
+        <div class="form-row">
+          <label class="field">
+            <span>Your name</span>
+            <input name="name" type="text" maxlength="80" placeholder="e.g. Aarav" autocomplete="name" required>
+          </label>
+          <label class="field">
+            <span>City <small>(optional)</small></span>
+            <input name="city" type="text" maxlength="80" placeholder="e.g. Pune" autocomplete="address-level2">
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label class="field">
+            <span>Hobby</span>
+            <select name="hobby" id="expHobbySelect" required></select>
+          </label>
+          <label class="field">
+            <span>Rating</span>
+            <select name="rating">
+              <option value="5" selected>★★★★★ – Loved it</option>
+              <option value="4">★★★★☆ – Great</option>
+              <option value="3">★★★☆☆ – Good</option>
+              <option value="2">★★☆☆☆ – Okay</option>
+              <option value="1">★☆☆☆☆ – Not for me</option>
+            </select>
+          </label>
+        </div>
+
+        <label class="field">
+          <span>Your story</span>
+          <textarea name="story" id="expStory" rows="5" maxlength="2000" placeholder="What did you try? How did it go?" required></textarea>
+          <small class="counter"><span id="expStoryCount">0</span> / 2000</small>
+        </label>
+
+        <label class="field">
+          <span>Your best tip <small>(optional)</small></span>
+          <input name="tip" type="text" maxlength="500" placeholder="One thing you wish you knew before starting">
+        </label>
+
+        <p class="form-error" id="expError" role="alert" hidden></p>
+        <p class="form-success" id="expSuccess" role="status" hidden></p>
+        <button class="btn" id="expSubmit" type="submit">Post story</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="fg">
+      <div>
+        <a class="logo" href="index.html">
+          <span class="logo-mark" data-icon="spark"></span>
+          <span class="logo-text g">HobbyVerse</span>
+        </a>
+        <p class="fabout">Find your next hobby, follow a step-by-step guide, track milestones and learn from real people across India.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="hobbies.html">All hobbies</a></li>
+          <li><a href="guides.html">Guides &amp; tutorials</a></li>
+          <li><a href="experiences.html">Real experiences</a></li>
+          <li><a href="roadmap.html">Activity roadmap</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Community</h4>
+        <ul>
+          <li><a href="experiences.html#share">Share your story</a></li>
+          <li><a href="roadmap.html">Track progress</a></li>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Popular hobbies</h4>
+        <ul>
+          <li><a href="hobby.html?id=hiking">Hiking</a></li>
+          <li><a href="hobby.html?id=skydiving">Skydiving</a></li>
+          <li><a href="hobby.html?id=climbing">Climbing</a></li>
+          <li><a href="hobby.html?id=surfing">Surfing</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="cp">© <span data-year></span> HobbyVerse · Built with Spring Boot &amp; vanilla JavaScript · Made for curious beginners.</p>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/experiences.js"></script>
+</body>
+</html>

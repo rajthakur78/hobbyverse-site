@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Everything you need to start a new hobby: a beginner guide, gear checklist, roadmap milestones and real experiences.">
+  <title>Hobby – HobbyVerse</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script src="js/theme-init.js"></script>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/guides.css">
+  <link rel="stylesheet" href="css/hobby.css">
+  <link rel="stylesheet" href="css/roadmap.css">
+</head>
+<body data-page="hobby">
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="bar"></div>
+  <nav aria-label="Main navigation">
+    <a class="logo" href="index.html" aria-label="HobbyVerse home">
+      <span class="logo-mark" data-icon="spark"></span>
+      <span class="logo-text g">HobbyVerse</span>
+    </a>
+    <ul id="nv">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="hobbies.html">Hobbies</a></li>
+      <li><a href="guides.html">Guides</a></li>
+      <li><a href="experiences.html">Experiences</a></li>
+      <li><a href="roadmap.html">Roadmap</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button type="button" id="sb" aria-label="Search hobbies and pages">
+        <span data-icon="search"></span>
+        <span class="sb-label">Search</span>
+        <kbd>Ctrl K</kbd>
+      </button>
+      <button type="button" id="tg" aria-label="Toggle color theme" title="Toggle light / dark theme">◐</button>
+    </div>
+  </nav>
+
+  <main id="main" class="pgin">
+    <div id="hobbyApp">
+      <div class="s pg">
+        <div class="box skel tall" aria-hidden="true"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="fg">
+      <div>
+        <a class="logo" href="index.html">
+          <span class="logo-mark" data-icon="spark"></span>
+          <span class="logo-text g">HobbyVerse</span>
+        </a>
+        <p class="fabout">Find your next hobby, follow a step-by-step guide, track milestones and learn from real people across India.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="hobbies.html">All hobbies</a></li>
+          <li><a href="guides.html">Guides &amp; tutorials</a></li>
+          <li><a href="experiences.html">Real experiences</a></li>
+          <li><a href="roadmap.html">Activity roadmap</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Community</h4>
+        <ul>
+          <li><a href="experiences.html#share">Share your story</a></li>
+          <li><a href="roadmap.html">Track progress</a></li>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Popular hobbies</h4>
+        <ul>
+          <li><a href="hobby.html?id=hiking">Hiking</a></li>
+          <li><a href="hobby.html?id=skydiving">Skydiving</a></li>
+          <li><a href="hobby.html?id=climbing">Climbing</a></li>
+          <li><a href="hobby.html?id=surfing">Surfing</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="cp">© <span data-year></span> HobbyVerse · Built with Spring Boot &amp; vanilla JavaScript · Made for curious beginners.</p>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/guide-view.js"></script>
+  <script src="js/roadmap-view.js"></script>
+  <script src="js/hobby.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+#el {
+  margin-bottom: 10px;
+}
+
+#experienceForm {
+  max-width: 640px;
+}
+
+.share-title {
+  margin-top: 54px;
+}
+
+@media (max-width: 640px) {
+  #el {
+    grid-template-columns: 1fr;
+  }
+}
